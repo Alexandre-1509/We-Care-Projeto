@@ -1,0 +1,128 @@
+* {
+    font-family: 'Montserrat', sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    margin: 44px 0 144px 76px
+}
+
+.link-header {
+    color: #989D9C;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 23px;
+    text-transform: uppercase;
+}
+
+.login-button {
+    width: 130px;
+    height: 41px;
+    border-radius: 20.5px;
+    background: #665AE1;
+    color: #FFF;
+    border: none;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.img-logo {
+    width: 568;
+    height: 500;
+    margin:  0 86px 0 125px;
+    display: inline-block
+}
+
+.content-area {
+    width: 50%;
+    display: inline-block;
+}
+
+h1 { 
+    color: #515151;
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 122px;
+}
+h2 {
+    color: #515151;
+    font-size: 58px;
+    font-weight: 500;
+    line-height: 70px;
+}
+
+p {
+    width: 515px;
+    text-align: justify;
+    color: #848484;
+    font-weight: 400;
+    font-size: 24px;
+    margin: 32px 0 65px ;
+}
+
+.explorer-button {
+    width: 239px;
+    height: 64px;
+    border-radius: 35px;
+    background: #ADFF00;
+    border: none;
+    color: #000;
+    font-size: 28px;
+    font-weight: 700;
+    cursor: pointer;
+    filter: drop-shadow( 4px 4px 4px #979797);
+}
+
+@media screen and (max-width: 860px) {
+    header {
+        display: none;
+    }
+
+    .img-logo {
+        display: block;
+        max-width: 90%;
+        height: 317px;
+        margin: 100px auto 0 auto;
+
+    }
+
+    main {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .content-area {
+        display: block;
+        height: 50%;
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    h1 {
+        font-size: 50px;
+        text-align: center;
+        line-height: normal;
+    }
+
+    h2 {
+        font-size: 30px;
+        text-align: center; 
+    }
+
+    p {
+        display: none;
+    }
+
+    .explorer-button {
+        display: block;
+        margin: 0 auto;
+        width: 240px;
+        height: 64px;
+    }
+}
